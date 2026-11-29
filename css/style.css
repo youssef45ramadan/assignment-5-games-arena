@@ -1,0 +1,1106 @@
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+.my-nav {
+  background-color: #0b0e13;
+  z-index: 1000;
+}
+.my-nav .navbar-brand {
+  color: #cbfe1c;
+}
+.my-nav .navbar-nav .nav-item {
+  margin-right: 20px;
+}
+.my-nav .navbar-nav a.nav-link {
+  color: white;
+  padding-inline: 0;
+  position: relative;
+}
+.my-nav .navbar-nav a.nav-link.active {
+  color: #cbfe1c;
+}
+.my-nav .navbar-nav a.nav-link.active::after {
+  content: "";
+  width: 100%;
+  height: 3px;
+  position: absolute;
+  background-color: #cbfe1c;
+  background-color: #cbfe1c;
+  left: 0;
+  bottom: 0;
+}
+.my-nav .navbar-nav a.nav-link::after {
+  content: "";
+  width: 0%;
+  height: 3px;
+  position: absolute;
+  background-color: #cbfe1c;
+  background-color: #cbfe1c;
+  left: 0;
+  bottom: 0;
+  transition: 1s ease;
+}
+.my-nav .navbar-nav a.nav-link:hover::after {
+  width: 100%;
+}
+.nav-item a.nav-link.btn-1 {
+  position: relative;
+  overflow: hidden;
+  background-color: #c5ff00;
+  color: black !important;
+  padding: 8px 25px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nav-item a.nav-link.btn-1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100px;
+  width: 50px;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.6),
+    rgba(255, 255, 255, 0)
+  );
+  transform: skewX(-30deg);
+}
+.nav-item a.nav-link.btn-1:hover::before {
+  animation: slide 1s ease-in-out;
+}
+@keyframes slide {
+  0% {
+    left: -100px;
+  }
+  100% {
+    left: 200px;
+  }
+}
+.header {
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.8)),
+    url(../image/hero-bg.jpg);
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  padding-top: 10%;
+}
+.header .header-box .header-content .heading {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+}
+.header .header-box .header-content .heading > span {
+  color: #cbfe1c;
+}
+.header .header-box .header-content .heading-p {
+  color: #c5c9d0;
+  line-height: 1.6;
+  padding-top: 20px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.header .header-box .header-content .but-1 {
+  background-color: #c5ff00;
+  color: black;
+  padding: 15px 25px;
+  border-radius: 10px;
+  margin-right: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.header .header-box .header-content .but-1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100px;
+  width: 50px;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.6),
+    rgba(255, 255, 255, 0)
+  );
+  transform: skewX(-30deg);
+}
+.header .header-box .header-content .but-1:hover::before {
+  animation: slide 0.7s ease-in-out;
+}
+@keyframes slide {
+  0% {
+    left: -100px;
+  }
+  100% {
+    left: 120%;
+  }
+}
+.header .header-box .header-content .but-2 {
+  border: 2px solid #c5ff00;
+  color: #c5ff00;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: 1s ease;
+}
+.header .header-box .header-content .but-2:hover {
+  background-color: #c5ff00;
+  color: black;
+}
+.header .header-box .header-content .but-2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100px;
+  width: 50px;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.6),
+    rgba(255, 255, 255, 0)
+  );
+  transform: skewX(-30deg);
+}
+.header .header-box .header-content .but-2:hover::before {
+  animation: slide 0.7s ease-in-out;
+}
+@keyframes slide {
+  0% {
+    left: -100px;
+  }
+  100% {
+    left: 120%;
+  }
+}
+.header .header-box .imges {
+  width: 50%;
+  position: relative;
+  padding: 20px;
+}
+.header .header-box img {
+  width: 100%;
+  height: 450px;
+  border: 4px solid #c5ff00;
+  object-fit: cover;
+  border-radius: 15px;
+  transform: rotate(1deg);
+}
+.header .header-box .imges .players-box {
+  position: absolute;
+  top: 81%;
+  right: 69%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #0b1018;
+  border: 1px solid #354052;
+  border-radius: 12px;
+  padding: 22px 25px;
+  width: 189px;
+  z-index: 2;
+}
+.header .header-box .imges .players-box .trophy {
+  color: #c5ff00;
+  font-size: 30px;
+}
+.header .header-box .imges .players-content p {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+.header .header-box .imges .players-content h3 {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+}
+@media (max-width: 768px) {
+  .header .header-box .header-content .heading {
+    padding-top: 40px;
+    width: 100%;
+    display: block;
+    flex-direction: column;
+    text-align: center;
+    font-size: 30px;
+  }
+  .header .header-box .imges {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .header .header-box {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header .header-box .header-content {
+    width: 100% !important;
+    padding: 15px !important;
+    text-align: center;
+  }
+  .header .header-box .header-content .heading {
+    padding-top: 50px;
+    font-size: 40px !important;
+    line-height: 1.25;
+    text-align: center;
+  }
+  .header .header-box .header-content .heading-p {
+    font-size: 14px;
+    line-height: 1.6;
+    padding-top: 15px;
+    font-weight: 500;
+  }
+  .header .header-box .header-content .butoon {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+  .header .header-box .header-content .but-1,
+  .header .header-box .header-content .but-2 {
+    width: 100%;
+    margin-right: 0;
+    padding: 13px 15px;
+    font-size: 14px;
+  }
+  .header .header-box .imges {
+    width: 100%;
+    padding: 15px;
+  }
+  .header .header-box .imges .players-box {
+    left: 0;
+    width: 170px;
+    padding: 15px;
+    gap: 12px;
+        font-size: 23px;
+  }
+}
+.games {
+  background-color: #0b0e13;
+  color: white;
+}
+.games .title {
+  text-align: center;
+}
+.games .title p {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 3.2px;
+  color: #cbfe1c;
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+.games .title p::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  right: -99px;
+  transform: translateY(-50%);
+}
+.games .title p::before {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to left, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  left: -99px;
+  transform: translateY(-50%);
+}
+.games .title h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #f1f1f1;
+  padding-top: 10px;
+}
+.games .carousel .carousel-control-prev,
+.games .carousel .carousel-control-next {
+  width: 60px;
+  height: 60px;
+  font-size: 30px;
+  border-radius: 50%;
+  border: 2px solid #364153;
+  color: white;
+  transition: 1s ease;
+}
+.games .carousel .carousel-control-prev:hover {
+  border-color: #cbfe1c;
+  color: #cbfe1c;
+}
+.games .carousel-control-next:hover {
+  border-color: #cbfe1c;
+  color: #cbfe1c;
+}
+.games .carousel-control-next-1 {
+  padding: 20px 20px;
+  border: 3px solid #cbfe1c;
+  border-radius: 15px;
+  background-color: #0b0e13;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #cbfe1c;
+  transition: 1s ease;
+}
+.games .carousel-control-next-1:hover {
+  background-color: #cbfe1c;
+  color: black;
+}
+.games .carousel .carousel-inner .carousel-item .card {
+  background-color: transparent;
+  border: 2px solid transparent;
+  position: relative;
+  border-radius: 22px;
+  transition: 1s ease;
+}
+.games .card .imge {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 1s ease;
+  position: relative;
+  cursor: pointer;
+  transition: 1s ease;
+}
+.games .card::after {
+  content: "";
+  position: absolute;
+  top: 145px;
+  left: 0;
+  right: 0px;
+  border-radius: 17px;
+  bottom: 0px;
+  background: linear-gradient(to top, #cbfe1c, transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.games .card:hover::after {
+  opacity: 0.5;
+}
+.games .card:hover img {
+  border: 2px solid #c5ff00;
+  background: linear-gradient(to bottom, #cbfe1c, #354052);
+}
+.games .card .card-span-1 {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 2px 12px;
+  border-radius: 30px;
+  background-color: rgba(11, 14, 19, 0.75);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: 1s ease;
+}
+.games .card .tego {
+  margin-right: 6px;
+  color: #c5ff00;
+}
+.games .card .card-span-2 {
+  position: absolute;
+  top: 20px;
+  left: 146px;
+  padding: 2px 12px;
+  border-radius: 30px;
+  background-color: rgba(11, 14, 19, 0.75);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: 1s ease;
+}
+.games .card .card-span-3 {
+  position: absolute;
+  top: 20px;
+  left: 178px;
+  padding: 2px 12px;
+  border-radius: 30px;
+  background-color: rgba(11, 14, 19, 0.75);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: 1s ease;
+}
+.games .card:hover .card-span-1 {
+  opacity: 1;
+  transform: translateY(0);
+  display: block;
+}
+.games .card:hover .card-span-2 {
+  opacity: 1;
+  transform: translateY(0);
+  display: block;
+}
+.games .card:hover .card-span-3 {
+  opacity: 1;
+  transform: translateY(0);
+  display: block;
+}
+.games .card .card-h3 {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  color: #0b0e13;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  transform: translateY(30px);
+  opacity: 0;
+  transition: 1s ease;
+}
+.games .card:hover .card-h3 {
+  opacity: 1;
+  transform: translateY(0);
+}
+.servese {
+  background-color: #0b0e13;
+  color: white;
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.servese .title {
+  text-align: center;
+  padding-bottom: 50px;
+}
+.servese .title .p-servese {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 3.2px;
+  color: #cbfe1c;
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+.servese .title .p-servese::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  right: -99px;
+  transform: translateY(-50%);
+}
+.servese .title p::before {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to left, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  left: -99px;
+  transform: translateY(-50%);
+}
+.servese .title h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #f1f1f1;
+  padding-top: 10px;
+}
+.servese .servese-p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #f1f1f1;
+  padding-top: 10px;
+}
+.servese .servese-span {
+  color: #c5ff00;
+}
+.servese .card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  border: 2px solid #1e2939;
+  margin-top: 100;
+  position: relative;
+  transition: 1s ease;
+}
+.servese .card:hover {
+  border-color: #c5ff00;
+}
+.servese .card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 1s ease;
+  position: relative;
+}
+.servese .card .servese-card::after {
+  content: "";
+  position: absolute;
+  border: 16px solid;
+  border-color: transparent transparent #c5ff00 transparent;
+  right: 13px;
+  bottom: 9px;
+  transform: rotate(135deg);
+  transform: translate(22px, 22px) rotate(135deg);
+  opacity: 0;
+  transition: 1s ease;
+}
+.servese .card .servese-card:hover::after {
+  transform: translate(5px, 5px) rotate(135deg);
+  opacity: 1;
+}
+.servese .card .servese-card::before {
+  content: "";
+  position: absolute;
+  border: 16px solid;
+  border-color: transparent transparent #c5ff00 transparent;
+  left: 8px;
+  top: 11px;
+  transform: translate(-22px, -22px) rotate(-45deg);
+  opacity: 0;
+  transition: 1s ease;
+}
+.servese .card .servese-card:hover::before {
+  transform: translate(-5px, -5px) rotate(-45deg);
+  opacity: 1;
+}
+.servese .card .servese-card .service-icon {
+  padding: 28px 30px;
+  background-color: #1e2939;
+  width: fit-content;
+  font-size: 30px;
+  margin: 0 auto;
+  color: #c5ff00;
+  border-radius: 15px;
+  transition: 1s ease;
+}
+.servese .card .servese-card .service-icon:hover {
+  background-color: #c5ff00;
+  color: black;
+}
+.servese .card .servese-card h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 25px;
+  color: #f1f1f1;
+  text-align: center;
+  padding-top: 30px;
+}
+.servese .card .servese-card h4 {
+  font-family: "Days One", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 25px;
+  color: #f1f1f1;
+  text-align: center;
+  padding-top: 10px;
+}
+.logos .line {
+  width: min(600px, 80%);
+  height: 2px;
+  margin: 0 auto 62px;
+  background: linear-gradient(to right, transparent, #cbfe1c, transparent);
+  box-shadow: 0 0 12px #cbfe1c;
+}
+.logos {
+  position: relative;
+  overflow: hidden;
+  background-color: #0b0e13;
+}
+.logos .static {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 16px;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 10%,
+    #000 90%,
+    transparent
+  );
+}
+.logos::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 62%;
+  width: 75%;
+  height: 260px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    ellipse,
+    rgba(170, 220, 25, 0.85),
+    transparent 70%
+  );
+}
+.logos .move {
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+.logos .reverse {
+  animation-direction: reverse;
+}
+.logos .group {
+  gap: 16px;
+  padding-right: 16px;
+}
+.logos img {
+  width: 96px;
+  border-radius: 14px;
+}
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.skills {
+  background-color: #0b0e13;
+  color: white;
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.skills .title {
+  text-align: center;
+  padding-bottom: 50px;
+}
+.skills .title .p-servese {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 3.2px;
+  color: #cbfe1c;
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+.skills .title .p-servese::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  right: -99px;
+  transform: translateY(-50%);
+}
+.skills .title p::before {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to left, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  left: -99px;
+  transform: translateY(-50%);
+}
+.skills .title h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #f1f1f1;
+  padding-top: 10px;
+}
+.skills .servese-p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #99a1af;
+  padding-top: 7px;
+}
+.skills .inaer {
+  position: relative;
+  cursor: pointer;
+}
+.skills .inaer::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: grayscale(100%);
+  transition: 1s ease;
+}
+.skills .inaer:hover::after {
+  transform: translateY(-100%);
+}
+
+.skills .inaer img {
+  border-radius: 15px;
+}
+.skills .inaer .skills-section .skills-h3 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #fff;
+  position: absolute;
+  bottom: 64px;
+  left: 36px;
+}
+.skills .inaer .skills-section .skills-description {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #cbfe1c;
+  position: absolute;
+  bottom: 23px;
+  left: 40px;
+}
+.skills .inaer .skills-section .skills-p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #99a1af;
+  position: absolute;
+  bottom: 5px;
+  left: 39px;
+}
+.skills .inaer .skills-span {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #cbfe1c;
+  position: absolute;
+  right: -21px;
+  bottom: 65px;
+  transform: rotate(90deg);
+}
+.skills .inaer .skills-span-2 {
+  position: absolute;
+  right: -5px;
+  bottom: 29px;
+}
+.skills .inaer .skills-span-3 {
+  position: absolute;
+  right: 14px;
+  bottom: 40px;
+}
+.skills .inaer .skills-span-4 {
+  position: absolute;
+  right: 8px;
+  bottom: 25px;
+}
+.skills .inaer .skills-span-5 {
+  position: absolute;
+  right: 17px;
+  bottom: 57px;
+}
+.skills .inaer .skills-span-6 {
+  position: absolute;
+  right: 6px;
+  bottom: 22px;
+}
+.skills .inaer .skills-span-7 {
+  position: absolute;
+  right: -6px;
+  bottom: 49px;
+}
+.skills .inaer .skills-span-8 {
+  position: absolute;
+  right: 13px;
+  bottom: 54px;
+}
+.contactus {
+  background-color: #0f1625;
+  color: white;
+  padding-top: 50px;
+  padding-bottom: 40px;
+}
+.contactus .title {
+  text-align: center;
+  padding-bottom: 50px;
+}
+.contactus .title .p-servese {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 3.2px;
+  color: #cbfe1c;
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+.contactus .title .p-servese::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  right: -99px;
+  transform: translateY(-50%);
+}
+.contactus .title p::before {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to left, #cbfe1c, transparent);
+  height: 2px;
+  width: 80px;
+  top: 50%;
+  left: -99px;
+  transform: translateY(-50%);
+}
+.contactus .title h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #f1f1f1;
+  padding-top: 10px;
+}
+.contactus .servese-p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 48px;
+  color: #99a1af;
+  padding-top: 7px;
+}
+.contactus .card {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  padding: 25px 50px;
+  background-color: #1e2939;
+  border-radius: 10px;
+}
+.contactus .icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #cbfe1c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+}
+.contactus .card p {
+  margin-top: 5px;
+  color: #5c6574;
+  font-size: 12px;
+}
+.contactus .card h3 {
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+}
+.contactus .community {
+  padding: 20px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #aaf645, #6ce963, #29e171);
+  color: #000;
+}
+.contactus .community h3 {
+  font-size: 24px;
+  margin: 0px 0px 16px;
+  font-weight: 700;
+  line-height: 32px;
+}
+.contactus .community p {
+  color: #0b0e13;
+  font-size: 15px;
+  font-weight: 400;
+  margin: 0px 0px 24px;
+  line-height: 24px;
+}
+.contactus .socials {
+  display: flex;
+  gap: 12px;
+}
+.contactus .socials a {
+  background-color: black;
+  color: #cbfe1c;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  padding: 22px;
+}
+.contactus .form-box {
+  padding: 24px;
+  background-color: #1e2939;
+  border-radius: 10px;
+}
+.contactus .form-box h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #f1f1f1;
+  margin: 0px 0px 24px;
+}
+.contactus .label {
+  margin-bottom: 6px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.contactus .form-control,
+.contactus .form-select {
+  padding: 16px 15px;
+  background-color: #364153;
+  border: 1px solid #4b5565;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 13px;
+}
+.contactus .form-control::placeholder {
+  color: #8b95a5;
+}
+.contactus .form-control:focus,
+.contactus .form-select:focus {
+  background-color: #364153;
+  color: #fff;
+  border-color: #cbfe1c;
+  box-shadow: none;
+}
+.contactus textarea.form-control {
+  resize: vertical;
+}
+.contactus .form-select option {
+  background-color: #1e293b;
+  color: #fff;
+}
+.contactus .check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9aa4b2;
+  font-size: 12px;
+}
+.contactus .check input {
+  width: 16px;
+  height: 16px;
+}
+.contactus .send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 18px;
+  background-color: #cbfe1c;
+  border: none;
+  border-radius: 6px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+}
+.contactus .stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #3a4558;
+  text-align: center;
+}
+.contactus .stats strong {
+  display: block;
+  color: #cbfe1c;
+  font-size: 20px;
+}
+.contactus .stats span {
+  color: #9aa4b2;
+  font-size: 11px;
+}
+.footer {
+  background-color: #000;
+  border-top: 1px solid #101828;
+  padding: 48px 0 32px;
+}
+.footer .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbfe1c;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.footer .about {
+  margin: 20px 0 24px;
+  color: #99a1af;
+  font-size: 14px;
+  line-height: 24px;
+}
+.footer .socials a {
+  color: #99a1af;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+.footer .socials a:hover {
+  color: #cbfe1c;
+}
+.footer h4 {
+  margin-bottom: 24px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+.footer ul li {
+  margin-bottom: 12px;
+}
+.footer ul a,
+.footer .footer-end a {
+  color: #99a1af;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 1s ease;
+}
+.footer ul a:hover,
+.footer .footer-end a:hover {
+  color: #cbfe1c;
+}
+.footer .bottom {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid #1e2939;
+}
+.footer .bottom p {
+  margin: 0;
+  color: #99a1af;
+  font-size: 16px;
+}
